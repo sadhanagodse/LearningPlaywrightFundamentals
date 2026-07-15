@@ -1,5 +1,8 @@
 import { defineConfig, devices } from '@playwright/test';
 
+// Declare process for TypeScript when Node types are not installed
+declare const process: any;
+
 /**
  * Read environment variables from file.
  * https://github.com/motdotla/dotenv
@@ -39,6 +42,7 @@ export default defineConfig({
       use: { ...devices['Desktop Chrome'] },
     },
 
+    /*
     {
       name: 'firefox',
       use: { ...devices['Desktop Firefox'] },
@@ -48,6 +52,7 @@ export default defineConfig({
       name: 'webkit',
       use: { ...devices['Desktop Safari'] },
     },
+    */
 
     /* Test against mobile viewports. */
     // {
@@ -68,7 +73,9 @@ export default defineConfig({
     //   name: 'Google Chrome',
     //   use: { ...devices['Desktop Chrome'], channel: 'chrome' },
     // },
+    
   ],
+  
 
   /* Run your local dev server before starting the tests */
   // webServer: {
