@@ -1,4 +1,5 @@
 import{test,expect} from '@playwright/test';
+import * as allure from "allure-js-commons";
 
 
 test("Login to Katalon Demo", async({page})=>{
@@ -10,7 +11,7 @@ test("Login to Katalon Demo", async({page})=>{
     let Btnmakeappnt = page.locator("//a[@id='btn-make-appointment']");
     await Btnmakeappnt.click();
 
-    
+  
     //***  */ Login Page * *** //
     //CSS  - User name
     let txtUserName = page.locator("input[id='txt-username']");
