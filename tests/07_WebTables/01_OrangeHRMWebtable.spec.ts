@@ -3,6 +3,7 @@ import { test,expect} from '@playwright/test';
 test("Identify Employee Teminated Status", async({page})=>{
 
     await page.goto ("https://awesomeqa.com/hr/web/index.php/auth/login");
+    await page.pause();
 
     // Enter UserName 
     await page.locator('input[name="username"]').fill("admin");

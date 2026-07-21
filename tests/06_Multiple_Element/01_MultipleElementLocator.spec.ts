@@ -24,7 +24,7 @@ test("Multiple Element - Student Login", async({page})=>{
      const pageNewURL:string = decodeURIComponent(page.url());
      console.log(pageNewURL);
 
-
+    
      let startpos = pageNewURL.indexOf("?");
      let endpos = pageNewURL.indexOf("password");
 
@@ -35,7 +35,7 @@ test("Multiple Element - Student Login", async({page})=>{
                 console.log("Email Validated");
         }
 
-  /// Using expect -- 
+  /// Using expect -- for Validation
     expect(pageNewURL).toContain(EmailInput);
     expect(pageNewURL).toContain(PasswordInput);
 });
